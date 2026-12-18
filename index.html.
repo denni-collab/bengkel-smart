@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bengkel Smart</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f5f9;
+      color: #172033;
+    }
+    header {
+      background: #14243a;
+      color: white;
+      padding: 22px;
+    }
+    header h1 { margin: 0 0 6px; }
+    header p { margin: 0; color: #cbd5e1; }
+    main { padding: 22px; max-width: 1100px; margin: auto; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #0000000d;
+    }
+    .card p { color: #64748b; margin-bottom: 8px; }
+    .card h2 { margin: 0; font-size: 25px; }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-top: 25px;
+    }
+    .menu button {
+      padding: 18px 10px;
+      border: 0;
+      border-radius: 10px;
+      background: white;
+      color: #14243a;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .menu button:hover { background: #dbeafe; }
+    .info {
+      background: white;
+      margin-top: 25px;
+      padding: 20px;
+      border-radius: 12px;
+    }
+    footer {
+      text-align: center;
+      color: #64748b;
+      padding: 25px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🔧 Bengkel Smart</h1>
+    <p>Sistem Manajemen Bengkel Motor</p>
+  </header>
+
+  <main>
+    <h2>Dashboard</h2>
+    <p>Selamat datang di Bengkel Smart.</p>
+
+    <section class="cards">
+      <div class="card">
+        <p>Total Transaksi</p>
+        <h2>0</h2>
+      </div>
+      <div class="card">
+        <p>Jumlah Sparepart</p>
+        <h2>0</h2>
+      </div>
+      <div class="card">
+        <p>Stok Menipis</p>
+        <h2>0</h2>
+      </div>
+      <div class="card">
+        <p>Pendapatan Hari Ini</p>
+        <h2>Rp 0</h2>
+      </div>
+    </section>
+
+    <h2>Menu Utama</h2>
+    <section class="menu">
+      <button onclick="pesan('Transaksi Servis')">🔧<br>Transaksi Servis</button>
+      <button onclick="pesan('Penjualan Sparepart')">🛒<br>Penjualan</button>
+      <button onclick="pesan('Data Sparepart')">📦<br>Data Sparepart</button>
+      <button onclick="pesan('Pembelian Barang')">📥<br>Pembelian</button>
+      <button onclick="pesan('Pengeluaran')">💰<br>Pengeluaran</button>
+      <button onclick="pesan('Laporan')">📊<br>Laporan</button>
+    </section>
+
+    <section class="info">
+      <h3>Status Sistem</h3>
+      <p>Website Bengkel Smart berhasil dimuat.</p>
+      <p id="status">Menunggu pengembangan berikutnya.</p>
+    </section>
+  </main>
+
+  <footer>Bengkel Smart © 2026</footer>
+
+  <script>
+    function pesan(menu) {
+      document.getElementById("status").textContent =
+        "Menu " + menu + " akan kita bangun pada tahap berikutnya.";
+    }
+  </script>
+</body>
+</html>
